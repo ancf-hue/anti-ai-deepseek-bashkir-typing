@@ -1122,25 +1122,40 @@
         var RATING = { 1: 'өйрәнсек', 2: 'өйрәнсек', 3: 'ышаныслы', 4: 'оҫта', 5: 'виртуоз' };
 
         // ============================================================
-        //  КЛАВИАТУРА: БАШҠОРТ РАСКЛАДКАҺЫ (ЙЦУКЕН + Ә Ө Ү Ҙ Ҡ Ң Һ Ҫ)
+        //  КЛАВИАТУРА: ЦИФРОВОЙ РЯД + ОФИЦИАЛЬНЫЙ БАШКИРСКИЙ РЯД + ЙЦУКЕН
         // ============================================================
         var KEY_ROWS = [
+            // отдельный цифровой ряд (для тренировки цифр)
             [
-                { char: 'ә', finger: 'f-left-pinky' },
-                { char: 'ө', finger: 'f-left-pinky' },
-                { char: 'ү', finger: 'f-left-ring' },
-                { char: 'ҙ', finger: 'f-left-middle' },
-                { char: 'ҡ', finger: 'f-left-index' },
-                { char: 'ң', finger: 'f-left-index' },
-                { char: 'һ', finger: 'f-right-index' },
-                { char: 'ҫ', finger: 'f-right-index' },
-                { char: '1', finger: 'f-right-middle' },
-                { char: '2', finger: 'f-right-ring' },
-                { char: '3', finger: 'f-right-pinky' },
-                { char: '4', finger: 'f-right-pinky' },
-                { char: '5', finger: 'f-right-pinky' },
+                { char: '1', finger: 'f-left-pinky' },
+                { char: '2', finger: 'f-left-ring' },
+                { char: '3', finger: 'f-left-middle' },
+                { char: '4', finger: 'f-left-index' },
+                { char: '5', finger: 'f-left-index' },
+                { char: '6', finger: 'f-right-index' },
+                { char: '7', finger: 'f-right-index' },
+                { char: '8', finger: 'f-right-middle' },
+                { char: '9', finger: 'f-right-ring' },
+                { char: '0', finger: 'f-right-pinky' },
+                { char: '-', finger: 'f-right-pinky' },
+                { char: '=', finger: 'f-right-pinky' },
                 { char: '⌫', finger: 'f-right-pinky', wide: true }
             ],
+            // официальный верхний ряд башкирской раскладки Windows
+            [
+                { char: 'ә', finger: 'f-left-pinky' },
+                { char: 'ө', finger: 'f-left-ring' },
+                { char: 'ҡ', finger: 'f-left-middle' },
+                { char: 'ғ', finger: 'f-left-index' },
+                { char: 'ҫ', finger: 'f-left-index' },
+                { char: 'ҙ', finger: 'f-right-index' },
+                { char: 'һ', finger: 'f-right-index' },
+                { char: 'ү', finger: 'f-right-middle' },
+                { char: 'ң', finger: 'f-right-ring' },
+                { char: '\\', finger: 'f-right-pinky' },
+                { char: '⌫', finger: 'f-right-pinky', wide: true }
+            ],
+            // ЙЦУКЕН
             [
                 { char: 'й', finger: 'f-left-pinky' },
                 { char: 'ц', finger: 'f-left-ring' },
@@ -1153,8 +1168,7 @@
                 { char: 'щ', finger: 'f-right-ring' },
                 { char: 'з', finger: 'f-right-pinky' },
                 { char: 'х', finger: 'f-right-pinky' },
-                { char: 'ъ', finger: 'f-right-pinky' },
-                { char: '№', finger: 'f-right-pinky' }
+                { char: 'ъ', finger: 'f-right-pinky' }
             ],
             [
                 { char: 'ф', finger: 'f-left-pinky' },
